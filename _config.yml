@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Xiaoyang Liu"
-  avatar           : "images/profile-photo.jpg"
+  avatar           : "images/profile-photo-portrait.jpg"
   bio              : "PhD candidate working on LLMs, post-training, and formal verification"
   location         : "Shanghai, China"
   employer         :

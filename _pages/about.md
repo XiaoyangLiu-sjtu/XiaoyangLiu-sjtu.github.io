@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Xiaoyang Liu"
-description: "Xiaoyang Liu is a PhD candidate at Shanghai Jiao Tong University working on large language models, post-training, Lean, and formal verification."
+description: "Xiaoyang Liu is a PhD candidate at Shanghai Jiao Tong University working on large language model post-training, agentic systems, and formal verification with Lean."
 excerpt: "Research in agentic systems, data synthesis, and model evaluation for large language models and formal verification."
 author_profile: false
 redirect_from:
@@ -13,37 +13,53 @@ redirect_from:
   <div class="profile-hero__content">
     <h1 id="profile-title">Xiaoyang Liu</h1>
     <nav class="profile-links" aria-label="Profile links">
-      <a href="mailto:xiaoyang.liu@sjtu.edu.cn"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
-      <a href="https://scholar.google.com/citations?user=BKTfL-gAAAAJ" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a>
-      <a href="https://github.com/XiaoyangLiu-sjtu" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      <a href="mailto:xiaoyang.liu@sjtu.edu.cn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Email</span>
+      </a>
+      <a href="https://scholar.google.com/citations?user=BKTfL-gAAAAJ" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
+        <span>Google Scholar</span>
+      </a>
+      <a href="https://github.com/XiaoyangLiu-sjtu" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        <span>GitHub</span>
+      </a>
     </nav>
-    <p class="profile-hero__statement">I am a third-year PhD candidate advised by <a href="https://math.sjtu.edu.cn/Default/teachershow/tags/MDAwMDAwMDAwMLKIet0" target="_blank" rel="noopener noreferrer">Prof. Tao Luo</a> at <a href="https://math.sjtu.edu.cn/Default/index/" target="_blank" rel="noopener noreferrer">School of Mathematical Sciences</a>, <a href="https://www.sjtu.edu.cn/" target="_blank" rel="noopener noreferrer">Shanghai Jiao Tong University (SJTU)</a>.</p>
-    <p class="availability">Since July 2026, I have been working as a Post-Training Research Intern at the Wizard Intelligence Learning Lab (WILL).</p>
+    <p class="profile-hero__statement">I am a third-year PhD candidate in the <a href="https://math.sjtu.edu.cn/Default/index/" target="_blank" rel="noopener noreferrer">School of Mathematical Sciences</a> at <a href="https://www.sjtu.edu.cn/" target="_blank" rel="noopener noreferrer">Shanghai Jiao Tong University (SJTU)</a>, advised by <a href="https://math.sjtu.edu.cn/Default/teachershow/tags/MDAwMDAwMDAwMLKIet0" target="_blank" rel="noopener noreferrer">Prof. Tao Luo</a>. My research focuses on large language model post-training, agentic systems, and formal verification with Lean.</p>
+    <p class="availability">Since July 2026, I have been a Post-Training Research Intern at the Wizard Intelligence Learning Lab (WILL).</p>
   </div>
   <figure class="profile-hero__portrait">
-    <img src="/images/profile-photo-square.jpg" alt="Portrait of Xiaoyang Liu" width="1000" height="1000">
+    <div class="profile-hero__frame">
+      <img src="/images/profile-photo-portrait.jpg" alt="Portrait of Xiaoyang Liu" width="580" height="580">
+    </div>
   </figure>
 </section>
 
-<section class="home-section research-section" id="research" aria-labelledby="research-title">
+<section class="home-section" id="research" aria-labelledby="research-title">
   <div class="section-heading">
     <h2 id="research-title">Research</h2>
   </div>
   <div class="section-content">
-    <p class="research-keywords">LLM · Lean · Post-Training · AI4Math</p>
-    <p class="section-lead">I work on large language models and post-training, with a focus on agentic systems, data synthesis, and model evaluation. My research connects LLMs with Lean to advance automated theorem proving and mathematical formalization.</p>
+    <ul class="research-keywords" aria-label="Research keywords">
+      <li>LLM</li>
+      <li>Lean</li>
+      <li>Post-Training</li>
+      <li>AI4Math</li>
+    </ul>
+    <p class="section-lead">My work bridges large language models and formal mathematics in Lean, aiming to make automated theorem proving, mathematical formalization, and verifiable code generation more reliable and scalable across three connected directions.</p>
     <div class="research-areas">
       <article>
         <h3>Agentic Systems</h3>
-        <p>Developing LLM-based agentic systems for theorem proving and mathematical formalization, with the goal of supporting mathematical research through reliable automation.</p>
+        <p>Exploring LLM-based agentic workflows for theorem proving and mathematical formalization, with the goal of supporting mathematical research through reliable, verifiable automation.</p>
       </article>
       <article>
         <h3>Data Synthesis</h3>
-        <p>Synthesizing high-quality training data and fine-tuning LLMs through expert iteration in <strong>ATLAS</strong>, and neuro-symbolic data generation and curriculum learning in <strong>DSR</strong>.</p>
+        <p>Building scalable post-training data pipelines for autoformalization—combining lifting, augmentation, and expert iteration in <a class="work-ref" href="#pub-atlas">ATLAS</a> with operator-tree-guided neuro-symbolic generation and curriculum learning in <a class="work-ref" href="#pub-dsr">DSR</a>.</p>
       </article>
       <article>
         <h3>Model Evaluation</h3>
-        <p>Developing semantic and structural evaluation with <strong>ASSESS</strong>, actionable error diagnosis and correction with <strong>FormalRx</strong>, and adversarial specification testing with <strong>VeriScale</strong>.</p>
+        <p>Designing faithful evaluation and diagnostic frameworks for formal outputs, spanning structural metrics (<a class="work-ref" href="#pub-gted">GTED</a>, <a class="work-ref" href="#pub-assess">ASSESS</a>), semantic error rectification (<a class="work-ref" href="#pub-formalrx">FormalRx</a>), and adversarial specification testing (<a class="work-ref" href="#pub-veriscale">VeriScale</a>).</p>
       </article>
     </div>
   </div>
@@ -56,70 +72,102 @@ redirect_from:
   <div class="section-content">
     <p class="publication-note"><strong>*</strong> Equal contribution. <strong>†</strong> Corresponding author.</p>
 
-    <article class="publication">
-      <div class="publication__body">
-        <p class="publication__venue">ICML 2026 · AI4Math Workshop</p>
-        <h3><a href="https://arxiv.org/abs/2605.22368v1" target="_blank" rel="noopener noreferrer">VeriScale: Adversarial Test-Suite Scaling for Verifiable Code Generation</a></h3>
-        <p class="publication__authors">Yifan Bai<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Zihao Mou, Guihong Wang, Jian Yu, Shuhan Xie, Yantao Li, Yangyu Zhang, Jingwei Liang<sup>†</sup>, Tao Luo<sup>†</sup></p>
-        <p class="publication__summary">An adversarial framework that expands and reduces test suites to expose unsound or incomplete formal specifications in verifiable code generation.</p>
-        <p class="publication__links"><a href="https://icml.cc/virtual/2026/82615" target="_blank" rel="noopener noreferrer">Official</a><a href="https://arxiv.org/abs/2605.22368v1" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://github.com/XiaoyangLiu-sjtu/VeriScale" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <article class="publication" id="pub-veriscale">
+      <div class="publication__meta">
+        <span class="publication__venue publication__venue--workshop">ICML 2026 · AI4Math Workshop</span>
+        <span class="publication__topic">Model Evaluation</span>
       </div>
+      <h3><a href="https://arxiv.org/abs/2605.22368v1" target="_blank" rel="noopener noreferrer">VeriScale: Adversarial Test-Suite Scaling for Verifiable Code Generation</a></h3>
+      <p class="publication__authors">Yifan Bai<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Zihao Mou, Guihong Wang, Jian Yu, Shuhan Xie, Yantao Li, Yangyu Zhang, Jingwei Liang<sup>†</sup>, Tao Luo<sup>†</sup></p>
+      <p class="publication__summary">Adversarially expands and distills test suites to uncover unsound or incomplete formal specifications in verifiable code generation.</p>
+      <p class="publication__links">
+        <a href="https://icml.cc/virtual/2026/82615" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://arxiv.org/abs/2605.22368v1" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://github.com/XiaoyangLiu-sjtu/VeriScale" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
     </article>
 
-    <article class="publication">
-      <div class="publication__body">
-        <p class="publication__venue">ICML 2026</p>
-        <h3><a href="https://arxiv.org/abs/2604.19000" target="_blank" rel="noopener noreferrer">Decompose, Structure, and Repair: A Neuro-Symbolic Framework for Autoformalization via Operator Trees</a></h3>
-        <p class="publication__authors"><strong>Xiaoyang Liu</strong>, Zineng Dong, Yifan Bai, Yantao Li, Yuntian Liu, Tao Luo<sup>†</sup></p>
-        <p class="publication__summary">A neuro-symbolic framework that structures autoformalization with operator trees and repairs failed Lean outputs.</p>
-        <p class="publication__links"><a href="https://icml.cc/virtual/2026/poster/62990" target="_blank" rel="noopener noreferrer">Official</a><a href="https://arxiv.org/abs/2604.19000" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://github.com/XiaoyangLiu-sjtu/DSR" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <article class="publication" id="pub-dsr">
+      <div class="publication__meta">
+        <span class="publication__venue publication__venue--main">ICML 2026</span>
+        <span class="publication__topic">Data Synthesis</span>
       </div>
+      <h3><a href="https://arxiv.org/abs/2604.19000" target="_blank" rel="noopener noreferrer">Decompose, Structure, and Repair: A Neuro-Symbolic Framework for Autoformalization via Operator Trees</a></h3>
+      <p class="publication__authors"><strong>Xiaoyang Liu</strong>, Zineng Dong, Yifan Bai, Yantao Li, Yuntian Liu, Tao Luo<sup>†</sup></p>
+      <p class="publication__summary">Uses operator-tree decomposition to guide statement autoformalization, paired with targeted Lean repair and curriculum-driven data synthesis.</p>
+      <p class="publication__links">
+        <a href="https://icml.cc/virtual/2026/poster/62990" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://arxiv.org/abs/2604.19000" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://github.com/XiaoyangLiu-sjtu/DSR" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
     </article>
 
-    <article class="publication">
-      <div class="publication__body">
-        <p class="publication__venue">ICML 2026</p>
-        <h3><a href="https://arxiv.org/abs/2607.04655" target="_blank" rel="noopener noreferrer">FormalRx: Rectify and eXamine Semantic Failures in Autoformalization</a></h3>
-        <p class="publication__authors">Haocheng Wang<sup>*</sup>, Baiyu Huang<sup>*</sup>, Yingjia Wan<sup>*</sup>, Xiao Zhu, <strong>Xiaoyang Liu</strong>, Yinya Huang<sup>†</sup>, Zhijiang Guo<sup>†</sup></p>
-        <p class="publication__summary">A framework for detecting, examining, and rectifying semantic failures in autoformalized statements.</p>
-        <p class="publication__links"><a href="https://proceedings.mlr.press/v306/wang26cg.html" target="_blank" rel="noopener noreferrer">Official</a><a href="https://arxiv.org/abs/2607.04655" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://huggingface.co/collections/LARK-Lab/formalrx" target="_blank" rel="noopener noreferrer">HuggingFace</a></p>
+    <article class="publication" id="pub-formalrx">
+      <div class="publication__meta">
+        <span class="publication__venue publication__venue--main">ICML 2026</span>
+        <span class="publication__topic">Model Evaluation</span>
       </div>
+      <h3><a href="https://arxiv.org/abs/2607.04655" target="_blank" rel="noopener noreferrer">FormalRx: Rectify and eXamine Semantic Failures in Autoformalization</a></h3>
+      <p class="publication__authors">Haocheng Wang<sup>*</sup>, Baiyu Huang<sup>*</sup>, Yingjia Wan<sup>*</sup>, Xiao Zhu, <strong>Xiaoyang Liu</strong>, Yinya Huang<sup>†</sup>, Zhijiang Guo<sup>†</sup></p>
+      <p class="publication__summary">Diagnoses fine-grained semantic mismatches in autoformalized Lean statements and turns error analysis into actionable statement corrections.</p>
+      <p class="publication__links">
+        <a href="https://proceedings.mlr.press/v306/wang26cg.html" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://arxiv.org/abs/2607.04655" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://huggingface.co/collections/LARK-Lab/formalrx" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+      </p>
     </article>
 
-    <article class="publication">
-      <div class="publication__body">
-        <p class="publication__venue">ICLR 2026</p>
-        <h3><a href="https://arxiv.org/abs/2509.22246" target="_blank" rel="noopener noreferrer">ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity</a></h3>
-        <p class="publication__authors"><strong>Xiaoyang Liu<sup>*</sup></strong>, Tao Zhu<sup>*</sup>, Zineng Dong, Yuntian Liu, Qingfeng Guo, Zhaoxuan Liu, Yu Chen, Tao Luo<sup>†</sup></p>
-        <p class="publication__summary">An evaluation framework that combines semantic and structural signals to compare formal statements.</p>
-        <p class="publication__links"><a href="https://iclr.cc/virtual/2026/poster/10008659" target="_blank" rel="noopener noreferrer">Official</a><a href="https://arxiv.org/abs/2509.22246" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://github.com/XiaoyangLiu-sjtu/ASSESS" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <article class="publication" id="pub-assess">
+      <div class="publication__meta">
+        <span class="publication__venue publication__venue--main">ICLR 2026</span>
+        <span class="publication__topic">Model Evaluation</span>
       </div>
+      <h3><a href="https://arxiv.org/abs/2509.22246" target="_blank" rel="noopener noreferrer">ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity</a></h3>
+      <p class="publication__authors"><strong>Xiaoyang Liu<sup>*</sup></strong>, Tao Zhu<sup>*</sup>, Zineng Dong, Yuntian Liu, Qingfeng Guo, Zhaoxuan Liu, Yu Chen, Tao Luo<sup>†</sup></p>
+      <p class="publication__summary">Combines semantic alignment with formal structural comparison to more faithfully judge equivalence between autoformalized and reference statements.</p>
+      <p class="publication__links">
+        <a href="https://iclr.cc/virtual/2026/poster/10008659" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://arxiv.org/abs/2509.22246" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://github.com/XiaoyangLiu-sjtu/ASSESS" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
     </article>
 
-    <article class="publication">
-      <div class="publication__body">
-        <p class="publication__venue">NeurIPS 2025</p>
-        <h3><a href="https://arxiv.org/abs/2502.05567" target="_blank" rel="noopener noreferrer">ATLAS: Autoformalizing Theorems through Lifting, Augmentation, and Synthesis of Data</a></h3>
-        <p class="publication__authors"><strong>Xiaoyang Liu</strong>, Kangjie Bao, Jiashuo Zhang, Yunqi Liu, Yu Chen, Yuntian Liu, Yang Jiao<sup>†</sup>, Tao Luo<sup>†</sup></p>
-        <p class="publication__summary">A data-centric approach to theorem autoformalization through lifting, augmentation, and synthesis.</p>
-        <p class="publication__links"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/5159aaee380391c366b27994ed225e4f-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Official</a><a href="https://arxiv.org/abs/2502.05567" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://github.com/XiaoyangLiu-sjtu/ATLAS" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <article class="publication" id="pub-atlas">
+      <div class="publication__meta">
+        <span class="publication__venue publication__venue--main">NeurIPS 2025</span>
+        <span class="publication__topic">Data Synthesis</span>
       </div>
+      <h3><a href="https://arxiv.org/abs/2502.05567" target="_blank" rel="noopener noreferrer">ATLAS: Autoformalizing Theorems through Lifting, Augmentation, and Synthesis of Data</a></h3>
+      <p class="publication__authors"><strong>Xiaoyang Liu</strong>, Kangjie Bao, Jiashuo Zhang, Yunqi Liu, Yu Chen, Yuntian Liu, Yang Jiao<sup>†</sup>, Tao Luo<sup>†</sup></p>
+      <p class="publication__summary">Scales theorem autoformalization training data via concept lifting, systematic augmentation, and expert-iteration synthesis for Lean.</p>
+      <p class="publication__links">
+        <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/5159aaee380391c366b27994ed225e4f-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://arxiv.org/abs/2502.05567" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://github.com/XiaoyangLiu-sjtu/ATLAS" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
     </article>
 
-    <article class="publication">
-      <div class="publication__body">
-        <p class="publication__venue">ICML 2025 · AI4Math Workshop</p>
-        <h3><a href="https://arxiv.org/abs/2507.07399" target="_blank" rel="noopener noreferrer">Generalized Tree Edit Distance (GTED): A Faithful Evaluation Metric for Statement Autoformalization</a></h3>
-        <p class="publication__authors">Yuntian Liu<sup>*</sup>, Tao Zhu<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Yu Chen, Zhaoxuan Liu, Qingfeng Guo, Jiashuo Zhang, Kangjie Bao, Tao Luo<sup>†</sup></p>
-        <p class="publication__summary">A tree-edit-distance metric designed to evaluate the structure and meaning of autoformalized statements.</p>
-        <p class="publication__links"><a href="https://icml.cc/virtual/2025/52459" target="_blank" rel="noopener noreferrer">Official</a><a href="https://arxiv.org/abs/2507.07399" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://github.com/XiaoyangLiu-sjtu/GTED" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <article class="publication" id="pub-gted">
+      <div class="publication__meta">
+        <span class="publication__venue publication__venue--workshop">ICML 2025 · AI4Math Workshop</span>
+        <span class="publication__topic">Model Evaluation</span>
       </div>
+      <h3><a href="https://arxiv.org/abs/2507.07399" target="_blank" rel="noopener noreferrer">Generalized Tree Edit Distance (GTED): A Faithful Evaluation Metric for Statement Autoformalization</a></h3>
+      <p class="publication__authors">Yuntian Liu<sup>*</sup>, Tao Zhu<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Yu Chen, Zhaoxuan Liu, Qingfeng Guo, Jiashuo Zhang, Kangjie Bao, Tao Luo<sup>†</sup></p>
+      <p class="publication__summary">Introduces a generalized tree-edit-distance metric over formal expression trees to capture both syntactic structure and mathematical equivalence.</p>
+      <p class="publication__links">
+        <a href="https://icml.cc/virtual/2025/52459" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://arxiv.org/abs/2507.07399" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://github.com/XiaoyangLiu-sjtu/GTED" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
     </article>
   </div>
 </section>
 
-<footer class="home-footer">
-  <p class="home-footer__statement">Last updated: October 2026</p>
-  <a href="mailto:xiaoyang.liu@sjtu.edu.cn">xiaoyang.liu@sjtu.edu.cn</a>
-  <p class="home-footer__meta">Xiaoyang Liu · Shanghai, China</p>
+<footer class="home-footer" id="contact">
+  <div class="home-footer__contact">
+    <span class="home-footer__name">Xiaoyang Liu</span>
+    <a class="home-footer__email" href="mailto:xiaoyang.liu@sjtu.edu.cn">xiaoyang.liu@sjtu.edu.cn</a>
+  </div>
+  <p class="home-footer__meta">Shanghai, China · Updated December 2026</p>
 </footer>

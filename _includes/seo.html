@@ -38,12 +38,13 @@
 {% endif %}
 
 {% if seo_description %}
+  <meta name="description" content="{{ seo_description }}">
   <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
 {% if seo_url %}
   <meta property="og:type" content="profile">
-  <meta property="og:image" content="{{ '/images/profile-photo.jpg' | prepend: seo_url }}">
+  <meta property="og:image" content="{{ '/images/profile-photo-portrait.jpg' | prepend: seo_url }}">
 {% endif %}
 
 {% if site.twitter.username %}
