@@ -81,7 +81,7 @@ redirect_from:
       <p class="publication__authors">Yifan Bai<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Zihao Mou, Guihong Wang, Jian Yu, Shuhan Xie, Yantao Li, Yangyu Zhang, Jingwei Liang<sup>†</sup>, Tao Luo<sup>†</sup></p>
       <p class="publication__summary">Adversarially expands and distills test suites to uncover unsound or incomplete formal specifications in verifiable code generation.</p>
       <p class="publication__links">
-        <a href="https://icml.cc/virtual/2026/82615" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://openreview.net/forum?id=5CrChyQ3Su" target="_blank" rel="noopener noreferrer">Official</a>
         <a href="https://arxiv.org/abs/2605.22368v1" target="_blank" rel="noopener noreferrer">arXiv</a>
         <a href="https://github.com/XiaoyangLiu-sjtu/VeriScale" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
@@ -96,7 +96,7 @@ redirect_from:
       <p class="publication__authors"><strong>Xiaoyang Liu</strong>, Zineng Dong, Yifan Bai, Yantao Li, Yuntian Liu, Tao Luo<sup>†</sup></p>
       <p class="publication__summary">Uses operator-tree decomposition to guide statement autoformalization, paired with targeted Lean repair and curriculum-driven data synthesis.</p>
       <p class="publication__links">
-        <a href="https://icml.cc/virtual/2026/poster/62990" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://proceedings.mlr.press/v306/liu26z.html" target="_blank" rel="noopener noreferrer">Official</a>
         <a href="https://arxiv.org/abs/2604.19000" target="_blank" rel="noopener noreferrer">arXiv</a>
         <a href="https://github.com/XiaoyangLiu-sjtu/DSR" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
@@ -126,7 +126,7 @@ redirect_from:
       <p class="publication__authors"><strong>Xiaoyang Liu<sup>*</sup></strong>, Tao Zhu<sup>*</sup>, Zineng Dong, Yuntian Liu, Qingfeng Guo, Zhaoxuan Liu, Yu Chen, Tao Luo<sup>†</sup></p>
       <p class="publication__summary">Combines semantic alignment with formal structural comparison to more faithfully judge equivalence between autoformalized and reference statements.</p>
       <p class="publication__links">
-        <a href="https://iclr.cc/virtual/2026/poster/10008659" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/e85ab050f8b6eb1d6095fba8731842a9-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Official</a>
         <a href="https://arxiv.org/abs/2509.22246" target="_blank" rel="noopener noreferrer">arXiv</a>
         <a href="https://github.com/XiaoyangLiu-sjtu/ASSESS" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
@@ -156,7 +156,7 @@ redirect_from:
       <p class="publication__authors">Yuntian Liu<sup>*</sup>, Tao Zhu<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Yu Chen, Zhaoxuan Liu, Qingfeng Guo, Jiashuo Zhang, Kangjie Bao, Tao Luo<sup>†</sup></p>
       <p class="publication__summary">Introduces a generalized tree-edit-distance metric over formal expression trees to capture both syntactic structure and mathematical equivalence.</p>
       <p class="publication__links">
-        <a href="https://icml.cc/virtual/2025/52459" target="_blank" rel="noopener noreferrer">Official</a>
+        <a href="https://openreview.net/forum?id=824rq5iguB" target="_blank" rel="noopener noreferrer">Official</a>
         <a href="https://arxiv.org/abs/2507.07399" target="_blank" rel="noopener noreferrer">arXiv</a>
         <a href="https://github.com/XiaoyangLiu-sjtu/GTED" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
