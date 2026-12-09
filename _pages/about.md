@@ -31,7 +31,7 @@ redirect_from:
   </div>
   <figure class="profile-hero__portrait">
     <div class="profile-hero__frame">
-      <img src="/images/profile-photo-portrait.jpg" alt="Portrait of Xiaoyang Liu" width="580" height="580">
+      <img src="/images/profile-photo-portrait.jpg" alt="Portrait of Xiaoyang Liu" width="1024" height="1024">
     </div>
   </figure>
 </section>
