@@ -74,15 +74,14 @@ redirect_from:
 
     <article class="publication" id="pub-veriscale">
       <div class="publication__meta">
-        <span class="publication__venue publication__venue--workshop">ICML 2026 · AI4Math Workshop</span>
+        <span class="publication__venue publication__venue--main">ICLR 2027</span>
         <span class="publication__topic">Model Evaluation</span>
       </div>
-      <h3><a href="https://arxiv.org/abs/2605.22368v1" target="_blank" rel="noopener noreferrer">VeriScale: Adversarial Test-Suite Scaling for Verifiable Code Generation</a></h3>
-      <p class="publication__authors">Yifan Bai<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Zihao Mou, Guihong Wang, Jian Yu, Shuhan Xie, Yantao Li, Yangyu Zhang, Jingwei Liang<sup>†</sup>, Tao Luo<sup>†</sup></p>
-      <p class="publication__summary">Adversarially expands and distills test suites to uncover unsound or incomplete formal specifications in verifiable code generation.</p>
+      <h3><a href="https://arxiv.org/abs/2605.22368" target="_blank" rel="noopener noreferrer">VeriScale: Adversarial Test-Suite Scaling for Formal Specification Evaluation</a></h3>
+      <p class="publication__authors">Yifan Bai<sup>*</sup>, <strong>Xiaoyang Liu<sup>*</sup></strong>, Zihao Mou, Guihong Wang, Jian Yu, Shuhan Xie, Yantao Li, Yangyu Zhang, Jiashuo Zhang, Jingwei Liang<sup>†</sup>, Tao Luo<sup>†</sup></p>
+      <p class="publication__summary">Scales and compresses test suites via adversarial implementations to expose unsound or incomplete formal specifications in Lean 4.</p>
       <p class="publication__links">
-        <a href="https://openreview.net/forum?id=5CrChyQ3Su" target="_blank" rel="noopener noreferrer">Official</a>
-        <a href="https://arxiv.org/abs/2605.22368v1" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://arxiv.org/abs/2605.22368" target="_blank" rel="noopener noreferrer">arXiv</a>
         <a href="https://github.com/XiaoyangLiu-sjtu/VeriScale" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
     </article>
