@@ -27,7 +27,6 @@ redirect_from:
       </a>
     </nav>
     <p class="profile-hero__statement">I am a third-year PhD candidate in the <a href="https://math.sjtu.edu.cn/Default/index/" target="_blank" rel="noopener noreferrer">School of Mathematical Sciences</a> at <a href="https://www.sjtu.edu.cn/" target="_blank" rel="noopener noreferrer">Shanghai Jiao Tong University (SJTU)</a>, advised by <a href="https://math.sjtu.edu.cn/Default/teachershow/tags/MDAwMDAwMDAwMLKIet0" target="_blank" rel="noopener noreferrer">Prof. Tao Luo</a>. My research focuses on large language model post-training, agentic systems, and formal verification with Lean.</p>
-    <p class="availability">Since July 2026, I have been a Post-Training Research Intern at the Wizard Intelligence Learning Lab (WILL).</p>
   </div>
   <figure class="profile-hero__portrait">
     <div class="profile-hero__frame">
@@ -159,6 +158,23 @@ redirect_from:
         <a href="https://arxiv.org/abs/2507.07399" target="_blank" rel="noopener noreferrer">arXiv</a>
         <a href="https://github.com/XiaoyangLiu-sjtu/GTED" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
+    </article>
+  </div>
+</section>
+
+<section class="home-section" id="experience" aria-labelledby="experience-title">
+  <div class="section-heading">
+    <h2 id="experience-title">Experience</h2>
+  </div>
+  <div class="section-content">
+    <article class="experience-item">
+      <div class="experience-item__header">
+        <div>
+          <h3>Post-Training Research Intern</h3>
+          <p class="experience-item__org">Wizard Intelligence Learning Lab (Will)</p>
+        </div>
+        <p class="experience-item__meta">Jul 2026 – Present · Shanghai, China</p>
+      </div>
     </article>
   </div>
 </section>
